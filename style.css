@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ALL THINGS */
+* {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.body-container-bg {
+    background-image: url('./assets/camera.jpg');
+    background-size: cover;
+    padding-right: 1cm;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+}
+
+span {
+    color: #ff9f1c;
+}
+
+/* ALL THINGS */
+
+/* HOME */
+.home {
+    background-image: url('./assets/camera.jpg');
+    background-size: cover;
+    padding-right: 1cm;
+}
+
+.text-left {
+    color: #fff;
+    flex: 0.9;
+}
+
+.image-container1 {
+    padding-top: 1.5cm;
+    margin-left: auto;
+}
+
+
+.shop:hover {
+    color: #ff9f1c !important;
+    /* Warna teks saat dihover */
+}
+
+/* HOME */
+
+/* PRODUCT */
+.product {
+    background-image: url('./assets/laptop.jpg');
+    padding-right: 1cm;
+    background-size: cover;
+}
+
+/* PRODUCT */
+
+/* ABOUT */
+.about {
+    background-image: url('./assets/iphone1.jpg');
+    padding-right: 1cm;
+    background-size: cover;
+}
+
+.text-right {
+    color: #fff;
+    flex: 0.9;
+
+}
+
+.image-container2 {
+    padding-top: 1.5cm;
+    margin-right: auto;
+}
+
+/* ABOUT */
+
+/* FEEDBACK */
+.feedback {
+    background-image: url('./assets/television.jpg');
+    padding-right: 1cm;
+    background-size: cover
+}
+
+/* FEEDBACK */
+
+/* REVIEW */
+.review {
+    background-image: url('./assets/television.jpg');
+    padding-right: 1cm;
+    background-size: cover
+}
+
+/* REVIEW */
+
+/* CREDIT */
+.credit {
+    background-image: url('assets/computer.jpg');
+    padding-right: 1cm;
+    background-size: cover
+}
+
+/* CREDIT */
+
+/* TERIMACREDIT */
+.terimacredit {
+    background-image: url('assets/computer.jpg');
+    padding-right: 1cm;
+    background-size: cover
+}
+
+.database {
+    margin: 0 auto;
+    width: 50%;
+}
+
+/* TERIMACREDIT */
+
+/* NAVBAR*/
+.navbar {
+    padding-top: 3vh;
+}
+
+.nav-link {
+    color: #fff;
+    font-size: larger;
+    font-weight: 550;
+}
+
+.navbar-brand img {
+    max-height: 30px;
+    width: auto;
+    padding-left: 1cm;
+}
+
+.pencetan a:hover {
+    color: #ff9f1c !important;
+}
+
+.pencetan button:hover {
+    color: #ff9f1c !important;
+}
+
+/* NAVBAR */
+
+/* FOOTER */
+.footer {
+    margin-top: 60px;
+}
+
+/* FOOTER */
